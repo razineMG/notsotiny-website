@@ -1,4 +1,3 @@
-// Numbers are taken directly from Table 1 of the NotSoTiny paper.
 const ROWS = [
   { name: 'VeriGen',     samples: 17,     locs: 17.05,  complexity: 2.12,  living: false, ref: 'https://arxiv.org/abs/2308.00708' },
   { name: 'VerilogEval', samples: 158,    locs: 16.58,  complexity: 2.22,  living: false, ref: 'https://arxiv.org/abs/2309.07544' },

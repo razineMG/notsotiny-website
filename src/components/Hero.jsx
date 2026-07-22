@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { LINKS } from '../constants.js';
 
 const scrollTo = (id) => () => {
@@ -12,8 +13,8 @@ export default function Hero() {
         <span className="badge">Accepted at DAC 2026</span>
         <h1 className="name">NotSoTiny</h1>
         <p className="tagline">
-          A large, living benchmark for RTL code generation — built from real Tiny Tapeout designs and
-          graded with formal equivalence checking.
+          A large, living benchmark for RTL code generation — built from real Tiny Tapeout designs
+          and graded with formal equivalence checking.
         </p>
 
         <div className="button-row">
@@ -21,6 +22,11 @@ export default function Hero() {
             <span className="icon"><i className="fa-solid fa-medal" /></span>
             <span>Leaderboard</span>
           </button>
+
+          <Link to="/details" className="button is-rounded">
+            <span className="icon"><i className="fa-solid fa-circle-info" /></span>
+            <span>About the benchmark</span>
+          </Link>
 
           <a className="button is-rounded" href={LINKS.paperArxiv} target="_blank" rel="noreferrer">
             <span className="icon"><i className="fa-regular fa-file-lines" /></span>

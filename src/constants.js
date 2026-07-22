@@ -1,43 +1,36 @@
-// All user-editable site content lives in this file.
-// Replace the TODO placeholders below as soon as the URLs are public.
-
 export const LINKS = {
-  paperArxiv: 'https://arxiv.org/abs/TODO',
-  github: 'https://github.com/TODO/notsotiny',
-  hfDataset: 'https://huggingface.co/datasets/TODO/notsotiny',
-  submitIssue: 'https://github.com/TODO/notsotiny/issues',
+  paperArxiv: 'https://arxiv.org/abs/2512.20823',
+  github: 'https://github.com/HPAI-BSC/TuRTLe',
+  hfDataset: 'https://huggingface.co/datasets/HPAI-BSC/NotSoTiny-25-12',
+  submitIssue: 'https://github.com/HPAI-BSC/TuRTLe/issues',
   tinyTapeout: 'https://tinytapeout.com',
+  turtleLeaderboard:
+    'https://huggingface.co/spaces/HPAI-BSC/TuRTLe-Leaderboard',
 };
 
-// Each shuttle keys a `public/data/leaderboard_<id>.csv` file.
-// `id` must be filename-safe; `label` is what the user sees on the slider.
+export const LEADERBOARD_CSV_URL =
+  'https://huggingface.co/spaces/HPAI-BSC/TuRTLe-Leaderboard/resolve/main/src/data/results_NotSoTiny-25-12.csv';
+
 export const SHUTTLES = [
-  { id: 'all',          label: 'All Shuttles', isAggregate: true },
-  { id: 'TT06',         label: 'TT06' },
-  { id: 'TT07',         label: 'TT07' },
-  { id: 'TT08',         label: 'TT08' },
-  { id: 'TT09',         label: 'TT09' },
-  { id: 'TT10_IHP-02',  label: 'TT10 IHP-02' },
-  { id: 'TT10_IHP-25a', label: 'TT10 IHP-25a' },
-  { id: 'TTsky25a',     label: 'TTsky25a' },
+  { id: 'all',          label: 'All Shuttles (NST-12-25)', isAggregate: true },
+  { id: 'TT06',         label: 'TT06',         hfLabel: 'TT06' },
+  { id: 'TT07',         label: 'TT07',         hfLabel: 'TT07' },
+  { id: 'TT08',         label: 'TT08',         hfLabel: 'TT08' },
+  { id: 'TT09',         label: 'TT09',         hfLabel: 'TT09' },
+  { id: 'TT10_IHP-02',  label: 'TT10 IHP-02',  hfLabel: 'TT10 IHP 02' },
+  { id: 'TT10_IHP-25a', label: 'TT10 IHP-25a', hfLabel: 'TT10 IHP 25a' },
+  { id: 'TTsky25a',     label: 'TTsky25a',     hfLabel: 'TTSky25a' },
 ];
 
 export const DEFAULT_SHUTTLE_ID = 'all';
 
-// Columns shown by default in the leaderboard. `accessor` matches the CSV header.
-// `numeric: true` enables numeric sort + right-aligned cells.
-// `format` controls cell rendering (e.g. percentage with 1 decimal).
 export const COLUMNS = [
-  { accessor: 'model',        label: 'Model',         numeric: false },
-  { accessor: 'organization', label: 'Organization',  numeric: false },
-  { accessor: 'params',       label: 'Params',        numeric: false },
-  { accessor: 'context',      label: 'Context',       numeric: false },
-  { accessor: 'stx',          label: 'STX (%)',       numeric: true, format: 'percent1' },
-  { accessor: 'eqv',          label: 'EQV (%)',       numeric: true, format: 'percent1', highlight: true },
-  { accessor: 'cov_mean',     label: 'Cov μ (%)',     numeric: true, format: 'percent1' },
+  { accessor: 'model',     label: 'Model',     numeric: false },
+  { accessor: 'stx',       label: 'STX (%)',   numeric: true, format: 'percent1' },
+  { accessor: 'eqv',       label: 'EQV (%)',   numeric: true, format: 'percent1', highlight: true },
+  { accessor: 'cov_mean',  label: 'Cov μ (%)', numeric: true, format: 'percent1' },
 ];
 
-// Default sort: descending EQV (the headline functional-correctness metric).
 export const DEFAULT_SORT = { accessor: 'eqv', order: 'desc' };
 
 export const NEWS = [

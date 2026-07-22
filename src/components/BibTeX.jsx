@@ -10,7 +10,7 @@ export default function BibTeX() {
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     } catch {
-      /* ignore — clipboard may be unavailable on http */
+      // Clipboard may be unavailable on plain HTTP.
     }
   };
 
