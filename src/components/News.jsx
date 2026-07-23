@@ -9,6 +9,13 @@ export default function News() {
           <div className="news-body">
             <h4>{item.title}</h4>
             <p>{item.body}</p>
+            {item.href && (
+              <p>
+                <a href={item.href} target="_blank" rel="noreferrer">
+                  {item.linkLabel || 'Learn more'}
+                </a>
+              </p>
+            )}
           </div>
         </div>
       ))}

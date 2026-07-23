@@ -35,6 +35,14 @@ export const DEFAULT_SORT = { accessor: 'eqv', order: 'desc' };
 
 export const NEWS = [
   {
+    date: '2026-07',
+    title: 'New release: NotSoTiny-26-07 (1,146 tasks)',
+    body:
+      'A new living-benchmark refresh is available: 1,146 deduplicated module-completion tasks sourced from the latest Tiny Tapeout shuttles.',
+    href: 'https://huggingface.co/datasets/HPAI-BSC/NotSoTiny-26-07',
+    linkLabel: 'View NotSoTiny-26-07 on Hugging Face',
+  },
+  {
     date: '2025-11',
     title: 'Accepted at DAC 2026',
     body: 'NotSoTiny will appear at the 63rd Design Automation Conference, July 26–29, 2026, Long Beach, CA.',
