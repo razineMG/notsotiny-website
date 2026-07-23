@@ -43,7 +43,7 @@ export const NEWS = [
     linkLabel: 'View NotSoTiny-26-07 on Hugging Face',
   },
   {
-    date: '2025-11',
+    date: '2026-03',
     title: 'Accepted at DAC 2026',
     body: 'NotSoTiny will appear at the 63rd Design Automation Conference, July 26–29, 2026, Long Beach, CA.',
   },
